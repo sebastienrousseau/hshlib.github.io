@@ -93,7 +93,7 @@ echo -n "correct horse battery staple" | hsh hash --algorithm argon2id
 
 ## Where next?
 
-- The [API guide](/documentation/) for presets, the builder, Cargo features
+- The [API guide](/guide/) for presets, the builder, Cargo features
   and the crates in the workspace.
 - The [migration guide](/migration/) if you are coming from `bcrypt`,
   `rust-argon2`, `argonautica` or an older hsh.

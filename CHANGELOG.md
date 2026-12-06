@@ -5,6 +5,15 @@
 All notable changes to the hsh website, hshlib.com (formerly hshlib.one),
 are documented here.
 
+## [0.0.5] - Unreleased
+
+### Changed
+
+- The API guide moves from /documentation/ to /guide/. hshlib.com
+  redirects /documentation to the API reference on docs.hshlib.com, so
+  the page there could not be reached, and the sitemap, the footer and
+  the Getting started link all pointed at a redirect.
+
 ## [0.0.4] - Unreleased
 
 ### Changed
