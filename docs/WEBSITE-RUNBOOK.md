@@ -10,7 +10,7 @@ directory: `public`. Security contact:
 `https://github.com/sebastienrousseau/hsh/security/advisories/new` in the
 site's `security.txt`; the zone's managed security.txt (which answers
 `/.well-known/security.txt` on the live domain) names
-`mailto:sebastian.rousseau@gmail.com`. Policy:
+`mailto:sebastienrousseau@users.noreply.github.com`. Policy:
 <https://github.com/sebastienrousseau/hsh/security/policy> (site file),
 <https://sebastienrousseau.com/about/#security> (zone file). Retired paths:
 `/documentation` (and everything under it) to
@@ -86,7 +86,7 @@ site's `security.txt`; the zone's managed security.txt (which answers
   (Contact: GitHub security advisories of hsh, Policy: hsh's security
   policy, Expires 2027-12-01). On the live domain Cloudflare's managed
   security.txt answers `/.well-known/security.txt` instead (Contact
-  mailto:sebastian.rousseau@gmail.com, Expires 2027-10-30), so the two
+  mailto:sebastienrousseau@users.noreply.github.com, Expires 2027-10-30), so the two
   paths will differ once the Worker serves `/security.txt`. Pending:
   owner decision on which file stands.
 
