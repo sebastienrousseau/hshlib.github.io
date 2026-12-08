@@ -1,8 +1,8 @@
 ---
 name: "hsh"
 short_name: "hsh"
-title: "Features: one policy, rehash on login, pepper and FIPS 140-3 mode | hsh"
-description: "What hsh does: hashing and verifying under one policy, rehash on login, Argon2id, bcrypt, scrypt and PBKDF2, a versioned HMAC pepper, a fail-closed FIPS 140-3 mode, safety rails, a command-line tool and general-purpose digests."
+title: "Features: one policy, rehash on login, FIPS 140-3 | hsh"
+description: "hsh hashes and verifies under one policy, rehashes on login, and offers Argon2id, bcrypt, scrypt, PBKDF2, a versioned pepper and a FIPS 140-3 mode."
 keywords: "hsh features, password policy Rust, rehash on login, password pepper Rust, FIPS PBKDF2 Rust, bcrypt 72 bytes"
 author: "Sebastien Rousseau"
 date: "2026-10-26"
@@ -15,6 +15,42 @@ eyebrow: "Features"
 headline: "What hsh does, and where it stops"
 lead: "Each section says what the feature is, how to turn it on and what is not finished yet."
 nav_features: "true"
+logo_url: "https://cloudcdn.pro/hsh/v1/logos/hsh.svg"
+brand_badge: "0.0.14"
+cta_label: "Get hsh"
+footer_note: "Password hashing for Rust that upgrades old hashes as users sign in."
+foot_feature_1_anchor: "hash-and-verify-with-one-policy"
+foot_feature_1_label: "One policy"
+foot_feature_2_anchor: "rehash-on-login"
+foot_feature_2_label: "Rehash on login"
+foot_feature_3_anchor: "four-algorithms"
+foot_feature_3_label: "Algorithms"
+foot_feature_4_anchor: "a-pepper-with-key-rotation"
+foot_feature_4_label: "Pepper"
+foot_feature_5_anchor: "fips-140-3-mode"
+foot_feature_5_label: "FIPS 140-3 mode"
+foot_feature_6_anchor: "command-line-tool"
+foot_feature_6_label: "Command-line tool"
+api_docs_url: "https://docs.rs/hsh"
+api_docs_label: "API reference on docs.rs"
+registry_url: "https://crates.io/crates/hsh"
+registry_label: "hsh on crates.io"
+repo_url: "https://github.com/sebastienrousseau/hsh"
+repo_label: "Source on GitHub"
+copyright_year: "2026"
+copyright_url: "https://sebastienrousseau.com/"
+copyright_holder: "Sebastien Rousseau"
+licence_note: "hsh is free software under the Apache License 2.0 or the MIT licence, at your option."
+footer_made_in: "Made with ❤️ in London."
+form_origin: "https://formspree.io"
+software_id: "hsh"
+software_description: "Password hashing library for Rust: Argon2id, bcrypt, scrypt and PBKDF2 behind one policy, PHC strings, rehash on login, a versioned pepper and a FIPS 140-3 mode."
+software_os: "Linux, macOS, Windows"
+software_language: "Rust"
+software_license: "[\"https://www.apache.org/licenses/LICENSE-2.0\", \"https://opensource.org/licenses/MIT\"]"
+author_name: "Sebastien Rousseau"
+author_url: "https://sebastienrousseau.com/"
+author_same_as: "https://github.com/sebastienrousseau"
 ---
 ## Hash and verify with one policy
 
@@ -100,7 +136,7 @@ without the pepper is `Invalid`, never accepted.
 
 `LocalPepper` keeps the keys in your process. The AWS KMS, Google Cloud KMS,
 Azure Key Vault and HashiCorp Vault providers in `hsh-kms` are stubs in
-0.0.10: they return an error.
+0.0.14: they return an error.
 
 ## FIPS 140-3 mode
 
@@ -160,7 +196,7 @@ assert_eq!(digest.len(), 32);
 ## Signed releases
 
 **The release workflow signs what it attaches to a GitHub release.** For
-0.0.10 that is a Linux x86-64 build of the `hsh` command and a `SHA256SUMS`
+0.0.14 that is a Linux x86-64 build of the `hsh` command and a `SHA256SUMS`
 file, each with a keyless cosign bundle, and the binary carries SLSA build
 provenance. The [security page](/security/#verifying-a-release) shows how to
 check them.

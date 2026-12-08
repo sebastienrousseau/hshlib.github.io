@@ -1,10 +1,12 @@
 # Third-party licences
 
-`_layouts/` is the **cipher** theme of the ssg-themes suite
-([ssg-themes.github.io](https://github.com/sebastienrousseau/ssg-themes.github.io)).
-cipher is not on that repository's `main` or in any commit yet: the files
-were copied from `themes/cipher/_layouts/` in the uncommitted `themes-27c`
-worktree on 2026-10-26, the same worktree the Prism theme came from.
+`_layouts/` is `themes/digest` of the ssg-themes suite
+([ssg-themes.github.io](https://github.com/sebastienrousseau/ssg-themes.github.io)),
+the site theme made from this site's layouts, which are derived from that
+suite's **cipher** theme. The cipher files were copied from
+`themes/cipher/_layouts/` in the uncommitted `themes-27c` worktree on
+2026-10-26, the same worktree the Prism theme came from; cipher has since
+been published as `themes/cipher`.
 cipher's `theme.toml` declares `license = "MIT"` and links the MIT licence
 text; the theme ships no licence file of its own, so
 `CIPHER-THEME-MIT.txt` is a copy of the themes repository's `LICENSE-MIT`.

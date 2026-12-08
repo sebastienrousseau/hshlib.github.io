@@ -2119,6 +2119,9 @@ input[type="range"] {
   text-decoration: none;
   font-size: 0.9rem;
   min-height: 44px;
+  /* 2.5.5 (AAA) sets 44px both ways: About, FAQ, Terms and RSS were
+     narrower than that. */
+  min-width: 44px;
   display: inline-flex;
   align-items: center;
   transition: color var(--transition-fast);
@@ -2367,5 +2370,14 @@ input[type="range"] {
 
 :is(.prose, .bento-content, .bento-sub-content) a:not([class]):hover {
   color: var(--accent-hover);
+}
+
+/* The links under each bento card are controls in a row of their own,
+   not words in a sentence, so 2.5.5's inline exception does not cover
+   them: each gets a 44px box, as the nav and footer links do. */
+:is(.bento-content, .bento-sub-content) p > a:not([class]) {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
 }
 

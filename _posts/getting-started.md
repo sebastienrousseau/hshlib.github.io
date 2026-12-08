@@ -1,8 +1,8 @@
 ---
 name: "hsh"
 short_name: "hsh"
-title: "Getting started with hsh: hash, verify and upgrade a password | hsh"
-description: "Add hsh to a Rust project, hash a password under the OWASP 2025 policy, verify it and save the upgraded hash, choose another algorithm, and install the command-line tool."
+title: "Getting started: hash, verify and upgrade | hsh"
+description: "Add hsh to a Rust project, hash a password under the OWASP 2025 policy, verify it, save the upgraded hash and install the command-line tool."
 keywords: "hsh getting started, cargo add hsh, Rust password hashing example, Argon2id Rust example"
 author: "Sebastien Rousseau"
 date: "2026-10-26"
@@ -15,14 +15,48 @@ eyebrow: "Getting started"
 headline: "Your first stored password"
 lead: "From an empty Rust project to a hash you can store and verify, in one file."
 nav_docs: "true"
+logo_url: "https://cloudcdn.pro/hsh/v1/logos/hsh.svg"
+brand_badge: "0.0.14"
+cta_label: "Get hsh"
+footer_note: "Password hashing for Rust that upgrades old hashes as users sign in."
+foot_feature_1_anchor: "hash-and-verify-with-one-policy"
+foot_feature_1_label: "One policy"
+foot_feature_2_anchor: "rehash-on-login"
+foot_feature_2_label: "Rehash on login"
+foot_feature_3_anchor: "four-algorithms"
+foot_feature_3_label: "Algorithms"
+foot_feature_4_anchor: "a-pepper-with-key-rotation"
+foot_feature_4_label: "Pepper"
+foot_feature_5_anchor: "fips-140-3-mode"
+foot_feature_5_label: "FIPS 140-3 mode"
+foot_feature_6_anchor: "command-line-tool"
+foot_feature_6_label: "Command-line tool"
+api_docs_url: "https://docs.rs/hsh"
+api_docs_label: "API reference on docs.rs"
+registry_url: "https://crates.io/crates/hsh"
+registry_label: "hsh on crates.io"
+repo_url: "https://github.com/sebastienrousseau/hsh"
+repo_label: "Source on GitHub"
+copyright_year: "2026"
+copyright_url: "https://sebastienrousseau.com/"
+copyright_holder: "Sebastien Rousseau"
+licence_note: "hsh is free software under the Apache License 2.0 or the MIT licence, at your option."
+footer_made_in: "Made with ❤️ in London."
+form_origin: "https://formspree.io"
+software_id: "hsh"
+software_description: "Password hashing library for Rust: Argon2id, bcrypt, scrypt and PBKDF2 behind one policy, PHC strings, rehash on login, a versioned pepper and a FIPS 140-3 mode."
+software_os: "Linux, macOS, Windows"
+software_language: "Rust"
+software_license: "[\"https://www.apache.org/licenses/LICENSE-2.0\", \"https://opensource.org/licenses/MIT\"]"
+author_name: "Sebastien Rousseau"
+author_url: "https://sebastienrousseau.com/"
+author_same_as: "https://github.com/sebastienrousseau"
 ---
 ## What do I need?
 
-Rust 1.85 or newer for the library. Its manifest declares 1.75, but the
-`bcrypt` dependency it pulls in today needs 1.85: on Rust 1.80 the build
-stops while reading a dependency's manifest, and on 1.85 it succeeds. The
-`hsh` command-line tool needs Rust 1.88. CI tests the workspace on Linux,
-macOS and Windows.
+Rust 1.89 or newer, for the library and the `hsh` command-line tool
+alike: every crate declares 1.89 since 0.0.13. CI tests the workspace on
+Linux, macOS and Windows.
 
 ## How do I add it?
 
@@ -34,10 +68,10 @@ or in `Cargo.toml`:
 
 ```toml
 [dependencies]
-hsh = "0.0.10"
+hsh = "0.0.14"
 ```
 
-0.0.10 is the latest release of `hsh` on crates.io. No Cargo features are on
+0.0.14 is the latest release of `hsh` on crates.io. No Cargo features are on
 by default.
 
 ## How do I hash and verify a password?
@@ -93,7 +127,7 @@ echo -n "correct horse battery staple" | hsh hash --algorithm argon2id
 
 ## Where next?
 
-- The [API guide](/documentation/) for presets, the builder, Cargo features
+- The [API guide](/guide/) for presets, the builder, Cargo features
   and the crates in the workspace.
 - The [migration guide](/migration/) if you are coming from `bcrypt`,
   `rust-argon2`, `argonautica` or an older hsh.

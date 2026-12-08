@@ -5,6 +5,67 @@
 All notable changes to the hsh website, hshlib.com (formerly hshlib.one),
 are documented here.
 
+## [0.0.5] - Unreleased
+
+In step with hsh 0.0.14.
+
+### Fixed
+
+- The site described hsh 0.0.10 as the latest release; 0.0.14 is, and
+  the first since 0.0.10 with all five crates on crates.io. The header
+  badge, install snippet, crate table, release verification commands
+  (with the versioned binary name the 0.0.10 instructions lacked), the
+  FAQ, the Rust version (1.89 for every crate since 0.0.13) and the
+  changelog page (0.0.13 and 0.0.14) follow.
+
+### Added
+
+- Cloudflare Workers static assets host the site (WEBSITE-STANDARD
+  section 1): `wrangler.jsonc` deploys `hshlib-preview` on workers.dev
+  from `feat/**` pushes and `hshlib` on the `hshlib.com/*` route from
+  `main`, through `.github/workflows/deploy-cloudflare.yml` (a dry run
+  on pull requests). A missing page gets the site's 404 page with a 404
+  status, and `worker/notFound.js` answers `/404` with a 404 too.
+- `mise.toml` pins ssg 0.0.77, the version CI installs by SHA-256
+  (was 0.0.69).
+- The layouts are declared as `themes/hshlib` in ssg-themes; the
+  quality gate fails when `_layouts/` differs from the theme at its
+  pinned commit (`make theme-sync`).
+- Dependabot keeps the SHA-pinned GitHub Actions current.
+- `docs/WEBSITE-RUNBOOK.md`: the standard's runbook, ticked with
+  evidence.
+
+### Removed
+
+- `.github/workflows/pages.yml`: `main` deploys the Worker only. The
+  last GitHub Pages deployment stays as the fallback until hshlib.com
+  is verified on the Worker, then the Pages site is deleted.
+
+### Changed
+
+- The layouts come from the renamed, brand-free `digest` theme
+  (formerly `hshlib`) in ssg-themes.github.io. The product copy the
+  old layouts printed now lives in each page's front matter, so the
+  pages render as before.
+- The build writes `public/` instead of `docs/`. `scripts/prune-output.py`
+  drops what the host must not serve: nested sitemap and feed copies,
+  the news sitemap, CNAME, ssg's build caches and `/404/` (the root
+  `404.html` is noindex). `scripts/check-seo.py` fails the build on
+  `index.html` links, development hosts and sitemap defects.
+- The logo and favicon come from cloudcdn.pro, which the page CSP now
+  allows for images. `/.well-known/ai-plugin.json` and `mcp.json` are
+  off: the site has no such endpoints.
+- `security.txt` is published at the root as well (ssg wrote an empty
+  file there), and expires within a year.
+- Titles of 60 characters or fewer and descriptions of 110 to 160
+  characters on every page (WEBSITE-STANDARD section 4): five titles
+  and eight descriptions were outside those bounds.
+
+- The API guide moves from /documentation/ to /guide/. hshlib.com
+  redirects /documentation to the API reference on docs.hshlib.com, so
+  the page there could not be reached, and the sitemap, the footer and
+  the Getting started link all pointed at a redirect.
+
 ## [0.0.4] - Unreleased
 
 ### Changed

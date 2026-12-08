@@ -2,7 +2,7 @@
 name: "hsh"
 short_name: "hsh"
 title: "Frequently asked questions about hsh | hsh"
-description: "Answers about hsh: what it is, quantum resistance, choosing an algorithm, migrating hashes, FIPS 140-3, cloud peppers, long bcrypt passwords, no_std, versions and the licence."
+description: "Answers about hsh: quantum resistance, choosing an algorithm, migrating hashes, FIPS 140-3, peppers, long bcrypt passwords, no_std and the licence."
 keywords: "hsh faq, hsh FIPS, hsh quantum, hsh bcrypt 72 bytes, hsh pepper KMS"
 author: "Sebastien Rousseau"
 date: "2026-10-26"
@@ -15,6 +15,42 @@ eyebrow: "FAQ"
 headline: "Frequently asked questions"
 lead: "Short answers first; each links to the page with the detail where there is one."
 nav_faqs: "true"
+logo_url: "https://cloudcdn.pro/hsh/v1/logos/hsh.svg"
+brand_badge: "0.0.14"
+cta_label: "Get hsh"
+footer_note: "Password hashing for Rust that upgrades old hashes as users sign in."
+foot_feature_1_anchor: "hash-and-verify-with-one-policy"
+foot_feature_1_label: "One policy"
+foot_feature_2_anchor: "rehash-on-login"
+foot_feature_2_label: "Rehash on login"
+foot_feature_3_anchor: "four-algorithms"
+foot_feature_3_label: "Algorithms"
+foot_feature_4_anchor: "a-pepper-with-key-rotation"
+foot_feature_4_label: "Pepper"
+foot_feature_5_anchor: "fips-140-3-mode"
+foot_feature_5_label: "FIPS 140-3 mode"
+foot_feature_6_anchor: "command-line-tool"
+foot_feature_6_label: "Command-line tool"
+api_docs_url: "https://docs.rs/hsh"
+api_docs_label: "API reference on docs.rs"
+registry_url: "https://crates.io/crates/hsh"
+registry_label: "hsh on crates.io"
+repo_url: "https://github.com/sebastienrousseau/hsh"
+repo_label: "Source on GitHub"
+copyright_year: "2026"
+copyright_url: "https://sebastienrousseau.com/"
+copyright_holder: "Sebastien Rousseau"
+licence_note: "hsh is free software under the Apache License 2.0 or the MIT licence, at your option."
+footer_made_in: "Made with ❤️ in London."
+form_origin: "https://formspree.io"
+software_id: "hsh"
+software_description: "Password hashing library for Rust: Argon2id, bcrypt, scrypt and PBKDF2 behind one policy, PHC strings, rehash on login, a versioned pepper and a FIPS 140-3 mode."
+software_os: "Linux, macOS, Windows"
+software_language: "Rust"
+software_license: "[\"https://www.apache.org/licenses/LICENSE-2.0\", \"https://opensource.org/licenses/MIT\"]"
+author_name: "Sebastien Rousseau"
+author_url: "https://sebastienrousseau.com/"
+author_same_as: "https://github.com/sebastienrousseau"
 ---
 ## What is hsh?
 
@@ -38,7 +74,7 @@ No. With the `fips` feature, a FIPS policy hashes with PBKDF2 inside the AWS-LC 
 
 ## Can the pepper live in a cloud KMS?
 
-Not yet. The AWS, Google Cloud, Azure and HashiCorp Vault providers are stubs in 0.0.10. `LocalPepper`, which keeps the keys in your process, works today.
+Not yet. The AWS, Google Cloud, Azure and HashiCorp Vault providers are stubs in 0.0.14. `LocalPepper`, which keeps the keys in your process, works today.
 
 ## Why does a long bcrypt password fail?
 
@@ -48,9 +84,9 @@ bcrypt only reads 72 bytes. Rather than hash a truncated password, hsh rejects i
 
 No. hsh needs std for the operating system's random-number generator.
 
-## Why is crates.io at 0.0.10 when the repository says 0.0.12?
+## Why did 0.0.12 and 0.0.13 not reach crates.io in full?
 
-The 0.0.12 release workflow failed, so the hsh library and hsh-cli were not published at 0.0.12, while hsh-kms and hsh-digest were. Use 0.0.10 of all four.
+Publishing stopped at hsh-backend-awslc, which had no crates.io trusted publisher, so only hsh-kms and hsh-digest were published at those versions. 0.0.14 publishes all five crates; use 0.0.14 of each.
 
 ## What does it cost, and under which licence?
 
@@ -106,7 +142,7 @@ Nothing. hsh is free software under the Apache License 2.0 or the MIT licence, a
       "name": "Can the pepper live in a cloud KMS?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Not yet. The AWS, Google Cloud, Azure and HashiCorp Vault providers are stubs in 0.0.10. LocalPepper, which keeps the keys in your process, works today."
+        "text": "Not yet. The AWS, Google Cloud, Azure and HashiCorp Vault providers are stubs in 0.0.14. LocalPepper, which keeps the keys in your process, works today."
       }
     },
     {
@@ -127,10 +163,10 @@ Nothing. hsh is free software under the Apache License 2.0 or the MIT licence, a
     },
     {
       "@type": "Question",
-      "name": "Why is crates.io at 0.0.10 when the repository says 0.0.12?",
+      "name": "Why did 0.0.12 and 0.0.13 not reach crates.io in full?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The 0.0.12 release workflow failed, so the hsh library and hsh-cli were not published at 0.0.12, while hsh-kms and hsh-digest were. Use 0.0.10 of all four."
+        "text": "Publishing stopped at hsh-backend-awslc, which had no crates.io trusted publisher, so only hsh-kms and hsh-digest were published at those versions. 0.0.14 publishes all five crates; use 0.0.14 of each."
       }
     },
     {
