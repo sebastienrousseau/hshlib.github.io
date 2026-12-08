@@ -35,6 +35,12 @@ In step with hsh 0.0.14.
 - `docs/WEBSITE-RUNBOOK.md`: the standard's runbook, ticked with
   evidence.
 
+### Removed
+
+- `.github/workflows/pages.yml`: `main` deploys the Worker only. The
+  last GitHub Pages deployment stays as the fallback until hshlib.com
+  is verified on the Worker, then the Pages site is deleted.
+
 ### Changed
 
 - The build writes `public/` instead of `docs/`. `scripts/prune-output.py`
