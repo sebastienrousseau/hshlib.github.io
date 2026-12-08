@@ -32,6 +32,8 @@ In step with hsh 0.0.14.
   quality gate fails when `_layouts/` differs from the theme at its
   pinned commit (`make theme-sync`).
 - Dependabot keeps the SHA-pinned GitHub Actions current.
+- `docs/WEBSITE-RUNBOOK.md`: the standard's runbook, ticked with
+  evidence.
 
 ### Changed
 
