@@ -49,10 +49,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     env:
-      # Pending: themes/hshlib is not yet published in ssg-themes.github.io.
-      # Set this to the commit that adds it. Until then the job fails, so
-      # the release cannot merge with layouts no theme vouches for.
-      THEME_SHA: "PENDING-themes-hshlib"
+      # The ssg-themes.github.io commit whose themes/hshlib/_layouts this
+      # site matches.
+      THEME_SHA: "1f67397c3187cbfb22f43d6c575ee9f36a6d3b08"
     steps:
       - name: Require a theme pin
         if: startsWith(env.THEME_SHA, 'PENDING')
