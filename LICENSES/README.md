@@ -1,6 +1,6 @@
 # Third-party licences
 
-`_layouts/` is `themes/hshlib` of the ssg-themes suite
+`_layouts/` is `themes/digest` of the ssg-themes suite
 ([ssg-themes.github.io](https://github.com/sebastienrousseau/ssg-themes.github.io)),
 the site theme made from this site's layouts, which are derived from that
 suite's **cipher** theme. The cipher files were copied from

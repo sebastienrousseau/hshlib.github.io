@@ -39,7 +39,7 @@ jobs:
       - name: Build and audit
         run: make build
 
-  # The layouts come from themes/hshlib in ssg-themes.github.io. Check
+  # The layouts come from themes/digest in ssg-themes.github.io. Check
   # the theme out at a pinned commit and fail when the committed _layouts/
   # differ from it, so a layout change made here without the theme change
   # (or the reverse) is caught in review. Bump THEME_SHA in the same pull
@@ -49,14 +49,14 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     env:
-      # The ssg-themes.github.io commit whose themes/hshlib/_layouts this
+      # The ssg-themes.github.io commit whose themes/digest/_layouts this
       # site matches.
-      THEME_SHA: "1f67397c3187cbfb22f43d6c575ee9f36a6d3b08"
+      THEME_SHA: "7f0fc1d893c90505cf94d00d1262811616cf3993"
     steps:
       - name: Require a theme pin
         if: startsWith(env.THEME_SHA, 'PENDING')
         run: |
-          echo "::error::THEME_SHA is not pinned: publish themes/hshlib in ssg-themes.github.io and set THEME_SHA to that commit."
+          echo "::error::THEME_SHA is not pinned: publish themes/digest in ssg-themes.github.io and set THEME_SHA to that commit."
           exit 1
 
       - name: Checkout Code
@@ -74,8 +74,8 @@ jobs:
 
       - name: Diff _layouts/ against the theme
         run: |
-          make theme-sync THEME_DIR=.theme/themes/hshlib
+          make theme-sync THEME_DIR=.theme/themes/digest
           if ! git diff --exit-code -- _layouts || [ -n "$(git status --porcelain -- _layouts)" ]; then
-            echo "::error::_layouts/ differs from themes/hshlib at ${THEME_SHA}. Change the theme in ssg-themes.github.io, run make theme-sync, and bump THEME_SHA."
+            echo "::error::_layouts/ differs from themes/digest at ${THEME_SHA}. Change the theme in ssg-themes.github.io, run make theme-sync, and bump THEME_SHA."
             exit 1
           fi

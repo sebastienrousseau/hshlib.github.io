@@ -43,6 +43,10 @@ In step with hsh 0.0.14.
 
 ### Changed
 
+- The layouts come from the renamed, brand-free `digest` theme
+  (formerly `hshlib`) in ssg-themes.github.io. The product copy the
+  old layouts printed now lives in each page's front matter, so the
+  pages render as before.
 - The build writes `public/` instead of `docs/`. `scripts/prune-output.py`
   drops what the host must not serve: nested sitemap and feed copies,
   the news sitemap, CNAME, ssg's build caches and `/404/` (the root
