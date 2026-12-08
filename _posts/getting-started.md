@@ -18,11 +18,9 @@ nav_docs: "true"
 ---
 ## What do I need?
 
-Rust 1.85 or newer for the library. Its manifest declares 1.75, but the
-`bcrypt` dependency it pulls in today needs 1.85: on Rust 1.80 the build
-stops while reading a dependency's manifest, and on 1.85 it succeeds. The
-`hsh` command-line tool needs Rust 1.88. CI tests the workspace on Linux,
-macOS and Windows.
+Rust 1.89 or newer, for the library and the `hsh` command-line tool
+alike: every crate declares 1.89 since 0.0.13. CI tests the workspace on
+Linux, macOS and Windows.
 
 ## How do I add it?
 
@@ -34,10 +32,10 @@ or in `Cargo.toml`:
 
 ```toml
 [dependencies]
-hsh = "0.0.10"
+hsh = "0.0.14"
 ```
 
-0.0.10 is the latest release of `hsh` on crates.io. No Cargo features are on
+0.0.14 is the latest release of `hsh` on crates.io. No Cargo features are on
 by default.
 
 ## How do I hash and verify a password?

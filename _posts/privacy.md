@@ -35,5 +35,5 @@ email address and message are used only to reply to you.
 ## Does hsh send data anywhere?
 
 No. hsh is a library that runs inside your program and makes no network
-calls in 0.0.10: the cloud pepper providers are stubs, and the salts come
+calls in 0.0.14: the cloud pepper providers are stubs, and the salts come
 from the operating system's random-number generator.

@@ -100,7 +100,7 @@ without the pepper is `Invalid`, never accepted.
 
 `LocalPepper` keeps the keys in your process. The AWS KMS, Google Cloud KMS,
 Azure Key Vault and HashiCorp Vault providers in `hsh-kms` are stubs in
-0.0.10: they return an error.
+0.0.14: they return an error.
 
 ## FIPS 140-3 mode
 
@@ -160,7 +160,7 @@ assert_eq!(digest.len(), 32);
 ## Signed releases
 
 **The release workflow signs what it attaches to a GitHub release.** For
-0.0.10 that is a Linux x86-64 build of the `hsh` command and a `SHA256SUMS`
+0.0.14 that is a Linux x86-64 build of the `hsh` command and a `SHA256SUMS`
 file, each with a keyless cosign bundle, and the binary carries SLSA build
 provenance. The [security page](/security/#verifying-a-release) shows how to
 check them.

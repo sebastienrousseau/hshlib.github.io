@@ -7,6 +7,17 @@ are documented here.
 
 ## [0.0.5] - Unreleased
 
+In step with hsh 0.0.14.
+
+### Fixed
+
+- The site described hsh 0.0.10 as the latest release; 0.0.14 is, and
+  the first since 0.0.10 with all five crates on crates.io. The header
+  badge, install snippet, crate table, release verification commands
+  (with the versioned binary name the 0.0.10 instructions lacked), the
+  FAQ, the Rust version (1.89 for every crate since 0.0.13) and the
+  changelog page (0.0.13 and 0.0.14) follow.
+
 ### Added
 
 - Cloudflare Workers static assets host the site (WEBSITE-STANDARD

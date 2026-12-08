@@ -38,7 +38,7 @@ No. With the `fips` feature, a FIPS policy hashes with PBKDF2 inside the AWS-LC 
 
 ## Can the pepper live in a cloud KMS?
 
-Not yet. The AWS, Google Cloud, Azure and HashiCorp Vault providers are stubs in 0.0.10. `LocalPepper`, which keeps the keys in your process, works today.
+Not yet. The AWS, Google Cloud, Azure and HashiCorp Vault providers are stubs in 0.0.14. `LocalPepper`, which keeps the keys in your process, works today.
 
 ## Why does a long bcrypt password fail?
 
@@ -48,9 +48,9 @@ bcrypt only reads 72 bytes. Rather than hash a truncated password, hsh rejects i
 
 No. hsh needs std for the operating system's random-number generator.
 
-## Why is crates.io at 0.0.10 when the repository says 0.0.12?
+## Why did 0.0.12 and 0.0.13 not reach crates.io in full?
 
-The 0.0.12 release workflow failed, so the hsh library and hsh-cli were not published at 0.0.12, while hsh-kms and hsh-digest were. Use 0.0.10 of all four.
+Publishing stopped at hsh-backend-awslc, which had no crates.io trusted publisher, so only hsh-kms and hsh-digest were published at those versions. 0.0.14 publishes all five crates; use 0.0.14 of each.
 
 ## What does it cost, and under which licence?
 
@@ -106,7 +106,7 @@ Nothing. hsh is free software under the Apache License 2.0 or the MIT licence, a
       "name": "Can the pepper live in a cloud KMS?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Not yet. The AWS, Google Cloud, Azure and HashiCorp Vault providers are stubs in 0.0.10. LocalPepper, which keeps the keys in your process, works today."
+        "text": "Not yet. The AWS, Google Cloud, Azure and HashiCorp Vault providers are stubs in 0.0.14. LocalPepper, which keeps the keys in your process, works today."
       }
     },
     {
@@ -127,10 +127,10 @@ Nothing. hsh is free software under the Apache License 2.0 or the MIT licence, a
     },
     {
       "@type": "Question",
-      "name": "Why is crates.io at 0.0.10 when the repository says 0.0.12?",
+      "name": "Why did 0.0.12 and 0.0.13 not reach crates.io in full?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The 0.0.12 release workflow failed, so the hsh library and hsh-cli were not published at 0.0.12, while hsh-kms and hsh-digest were. Use 0.0.10 of all four."
+        "text": "Publishing stopped at hsh-backend-awslc, which had no crates.io trusted publisher, so only hsh-kms and hsh-digest were published at those versions. 0.0.14 publishes all five crates; use 0.0.14 of each."
       }
     },
     {

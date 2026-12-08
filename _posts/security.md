@@ -49,7 +49,7 @@ denial of service through parameters a caller chooses to make expensive.
 ## What is not finished?
 
 - **Cloud pepper providers.** The AWS KMS, Google Cloud KMS, Azure Key Vault
-  and HashiCorp Vault providers in `hsh-kms` 0.0.10 are stubs that return an
+  and HashiCorp Vault providers in `hsh-kms` 0.0.14 are stubs that return an
   error. `LocalPepper` is the working provider.
 - **KangarooTwelve and Ascon** in `hsh-digest` have feature names but no
   implementation.
@@ -67,19 +67,19 @@ denial of service through parameters a caller chooses to make expensive.
 
 ## Verifying a release
 
-The 0.0.10 GitHub release attaches a Linux x86-64 build of the `hsh` command
+The 0.0.14 GitHub release attaches a Linux x86-64 build of the `hsh` command
 and a `SHA256SUMS` file, each signed with keyless cosign:
 
 ```bash
-gh release download v0.0.10 --repo sebastienrousseau/hsh
+gh release download v0.0.14 --repo sebastienrousseau/hsh
 cosign verify-blob \
   --certificate-identity-regexp '^https://github\.com/sebastienrousseau/hsh/' \
   --certificate-oidc-issuer https://token.actions.githubusercontent.com \
-  --bundle hsh--x86_64-unknown-linux-gnu.cosign-bundle.json \
-  hsh--x86_64-unknown-linux-gnu
-gh attestation verify --owner sebastienrousseau hsh--x86_64-unknown-linux-gnu
+  --bundle hsh-0.0.14-x86_64-unknown-linux-gnu.cosign-bundle.json \
+  hsh-0.0.14-x86_64-unknown-linux-gnu
+gh attestation verify --owner sebastienrousseau hsh-0.0.14-x86_64-unknown-linux-gnu
 ```
 
-The attestation names `.github/workflows/release.yml` at the `v0.0.10` tag as
+The attestation names `.github/workflows/release.yml` at the `v0.0.14` tag as
 the build that produced the binary. The crates on crates.io do not carry an
 attestation; Cargo checks each one against the SHA-256 the registry records.

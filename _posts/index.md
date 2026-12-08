@@ -33,9 +33,8 @@ post-quantum key exchange or signatures, use a library built for them.
 
 ## Which version should I use?
 
-0.0.10, the latest release of the `hsh` library on crates.io, published on
-27 May 2026. The repository is tagged 0.0.12, but that release did not reach
-crates.io for the library or the command-line tool. The
+0.0.14, published on 26 November 2026: the latest release, and the first
+since 0.0.10 to put all five crates on crates.io. Use 0.0.14 of each. The
 [changelog](/changelog/) has the detail.
 
 ## Who makes it?

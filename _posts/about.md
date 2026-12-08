@@ -28,9 +28,9 @@ the Hash (HSH) library contributors. He is on
 | :--- | :--- |
 | **Crates** | `hsh`, `hsh-cli`, `hsh-kms`, `hsh-digest` and `hsh-backend-awslc` on crates.io |
 | **Language** | Rust, 2021 edition (2024 for `hsh-cli`) |
-| **Rust version** | 1.85 or newer for the library in practice, 1.88 for `hsh-cli` |
+| **Rust version** | 1.89 or newer, for every crate |
 | **Licence** | Apache-2.0 or MIT, at your option |
-| **Latest library release** | [0.0.10](https://crates.io/crates/hsh/0.0.10), 27 May 2026 |
+| **Latest library release** | [0.0.14](https://crates.io/crates/hsh/0.0.14), 26 November 2026 |
 | **Source** | [github.com/sebastienrousseau/hsh](https://github.com/sebastienrousseau/hsh) |
 | **API reference** | [docs.rs/hsh](https://docs.rs/hsh) |
 | **Security policy** | [SECURITY.md](https://github.com/sebastienrousseau/hsh/security/policy) |

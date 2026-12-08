@@ -57,7 +57,7 @@ says what to change.
 | `pepper` | `hsh` | `Policy::with_pepper`, through `hsh-kms` |
 | `fips` | `hsh` | PBKDF2 through the AWS-LC FIPS module, through `hsh-backend-awslc` |
 | `compat-v0_0_x` | `hsh` | The pre-0.0.9 API, deprecated, for migration only |
-| `aws-kms`, `gcp-kms`, `azure-key-vault`, `hashicorp-vault` | `hsh-kms` | Pepper providers; stubs that return an error in 0.0.10 |
+| `aws-kms`, `gcp-kms`, `azure-key-vault`, `hashicorp-vault` | `hsh-kms` | Pepper providers; stubs that return an error in 0.0.14 |
 | `sha2`, `sha3`, `blake3` | `hsh-digest` | The digest families, on by default |
 | `k12`, `ascon` | `hsh-digest` | Reserved; not implemented |
 
@@ -65,13 +65,13 @@ says what to change.
 
 | Crate | What it is | Latest on crates.io |
 | :--- | :--- | :--- |
-| [`hsh`](https://crates.io/crates/hsh) | The library | 0.0.10 |
-| [`hsh-cli`](https://crates.io/crates/hsh-cli) | The `hsh` command | 0.0.10 |
-| [`hsh-kms`](https://crates.io/crates/hsh-kms) | The `Pepper` trait and `LocalPepper` | 0.0.12 |
-| [`hsh-digest`](https://crates.io/crates/hsh-digest) | SHA-2, SHA-3 and BLAKE3, not for passwords | 0.0.12 |
-| [`hsh-backend-awslc`](https://crates.io/crates/hsh-backend-awslc) | PBKDF2 through `aws-lc-rs`, for the `fips` feature | 0.0.10 |
+| [`hsh`](https://crates.io/crates/hsh) | The library | 0.0.14 |
+| [`hsh-cli`](https://crates.io/crates/hsh-cli) | The `hsh` command | 0.0.14 |
+| [`hsh-kms`](https://crates.io/crates/hsh-kms) | The `Pepper` trait and `LocalPepper` | 0.0.14 |
+| [`hsh-digest`](https://crates.io/crates/hsh-digest) | SHA-2, SHA-3 and BLAKE3, not for passwords | 0.0.14 |
+| [`hsh-backend-awslc`](https://crates.io/crates/hsh-backend-awslc) | PBKDF2 through `aws-lc-rs`, for the `fips` feature | 0.0.14 |
 
-Use the 0.0.10 versions of `hsh-kms` and `hsh-digest` with `hsh` 0.0.10.
+Use the same version, 0.0.14, of every crate.
 
 ## Where is the full reference?
 

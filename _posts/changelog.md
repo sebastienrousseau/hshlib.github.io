@@ -1,9 +1,9 @@
 ---
 name: "hsh"
 short_name: "hsh"
-title: "Changelog: hsh releases up to 0.0.12 | hsh"
-description: "What changed in hsh's recent releases, from the 0.0.9 rewrite to the FIPS backend in 0.0.10 and the partial 0.0.12 release, with links to the full changelog."
-keywords: "hsh changelog, hsh releases, hsh 0.0.10, hsh 0.0.9"
+title: "Changelog: hsh releases up to 0.0.14 | hsh"
+description: "What changed in hsh's recent releases, from the 0.0.9 rewrite and the FIPS backend in 0.0.10 to 0.0.14, the first full publish since."
+keywords: "hsh changelog, hsh releases, hsh 0.0.14, hsh 0.0.13, hsh 0.0.10, hsh 0.0.9"
 author: "Sebastien Rousseau"
 date: "2026-10-26"
 news_publication_date: "2026-10-26"
@@ -12,9 +12,29 @@ language: "en-GB"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Changelog"
-headline: "hsh releases up to 26 October 2026"
+headline: "hsh releases up to 26 November 2026"
 lead: "The recent releases, summarised from the project's CHANGELOG.md, dated by crates.io and GitHub."
 ---
+## 0.0.14, 26 November 2026
+
+- All five crates are on crates.io at 0.0.14 (`hsh`, `hsh-cli`, `hsh-kms`,
+  `hsh-digest`, `hsh-backend-awslc`): the first complete publish since
+  0.0.10. `hsh-backend-awslc` gained the crates.io trusted publisher it
+  lacked, where publishing had stopped since 0.0.12.
+- The release workflow's crates.io step can be re-run after a partial
+  publish, and the release binary's attestation artefact carries the
+  version in its name again.
+- The code is 0.0.13's apart from these release fixes.
+
+## 0.0.13, 26 November 2026 (partly published)
+
+- Every crate needs Rust 1.89 (the libraries declared 1.75 and `hsh-cli`
+  1.88).
+- The hash half of the RustCrypto update: `sha2` 0.11, `sha3` 0.12,
+  `digest` 0.11, `hmac` 0.13 and `pbkdf2` 0.13. Digest, PBKDF2 and pepper
+  outputs are unchanged, checked by known-answer tests on both stacks.
+- Only `hsh-kms` and `hsh-digest` reached crates.io at 0.0.13.
+
 ## 0.0.12, 11 October 2026 (partly published)
 
 - Dependency and CI updates.
