@@ -34,6 +34,9 @@ are documented here.
   off: the site has no such endpoints.
 - `security.txt` is published at the root as well (ssg wrote an empty
   file there), and expires within a year.
+- Titles of 60 characters or fewer and descriptions of 110 to 160
+  characters on every page (WEBSITE-STANDARD section 4): five titles
+  and eight descriptions were outside those bounds.
 
 - The API guide moves from /documentation/ to /guide/. hshlib.com
   redirects /documentation to the API reference on docs.hshlib.com, so

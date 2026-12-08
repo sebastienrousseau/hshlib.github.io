@@ -1,8 +1,8 @@
 ---
 name: "hsh"
 short_name: "hsh"
-title: "Migrate to hsh from bcrypt, rust-argon2, argonautica or an older hsh | hsh"
-description: "How to move password storage to hsh from the bcrypt, rust-argon2 or argonautica crates or from an older hsh, keeping existing hashes valid and upgrading them as users sign in."
+title: "Migrate to hsh from bcrypt, rust-argon2 or argonautica | hsh"
+description: "Move password storage to hsh from bcrypt, rust-argon2, argonautica or an older hsh, keeping existing hashes valid and upgrading them at sign-in."
 keywords: "hsh migration, bcrypt to argon2id Rust, rust-argon2 migration, argonautica replacement"
 author: "Sebastien Rousseau"
 date: "2026-10-26"

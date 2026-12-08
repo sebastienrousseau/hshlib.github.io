@@ -2,7 +2,7 @@
 name: "hsh"
 short_name: "hsh"
 title: "Accessibility statement | hsh"
-description: "How hshlib.com is built to be accessible, how it is checked on every build, and how to report a barrier."
+description: "How hshlib.com is built to be accessible, how every build checks it against WCAG, and how to report a barrier you meet on the site."
 keywords: "hsh accessibility, accessibility statement"
 author: "Sebastien Rousseau"
 date: "2026-10-26"

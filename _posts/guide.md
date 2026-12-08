@@ -1,7 +1,7 @@
 ---
 name: "hsh"
 short_name: "hsh"
-title: "API guide: policies, the builder, Cargo features and crates | hsh"
+title: "API guide: policies, builder, features and crates | hsh"
 description: "A guide to hsh's API: the two calls, the policy presets and builder, the outcomes, errors, every Cargo feature and the crates in the workspace."
 keywords: "hsh api, hsh Policy, PolicyBuilder, verify_and_upgrade, hsh cargo features"
 author: "Sebastien Rousseau"

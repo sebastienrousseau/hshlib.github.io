@@ -1,8 +1,8 @@
 ---
 name: "hsh"
 short_name: "hsh"
-title: "Getting started with hsh: hash, verify and upgrade a password | hsh"
-description: "Add hsh to a Rust project, hash a password under the OWASP 2025 policy, verify it and save the upgraded hash, choose another algorithm, and install the command-line tool."
+title: "Getting started: hash, verify and upgrade | hsh"
+description: "Add hsh to a Rust project, hash a password under the OWASP 2025 policy, verify it, save the upgraded hash and install the command-line tool."
 keywords: "hsh getting started, cargo add hsh, Rust password hashing example, Argon2id Rust example"
 author: "Sebastien Rousseau"
 date: "2026-10-26"

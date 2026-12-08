@@ -2,7 +2,7 @@
 name: "hsh"
 short_name: "hsh"
 title: "Performance: calibrating the cost of a password hash | hsh"
-description: "How long hsh takes to hash a password depends on the parameters and the machine. How to measure it with hsh calibrate and the Criterion benchmarks, and why no fixed numbers are published."
+description: "How long hsh takes to hash a password depends on the parameters and the machine: measure it with hsh calibrate and the Criterion benchmarks."
 keywords: "hsh benchmark, Argon2id cost, password hashing performance, hsh calibrate"
 author: "Sebastien Rousseau"
 date: "2026-10-26"

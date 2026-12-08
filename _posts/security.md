@@ -1,7 +1,7 @@
 ---
 name: "hsh"
 short_name: "hsh"
-title: "Security: reporting, what hsh defends against, and verifying a release | hsh"
+title: "Security: reporting, threats and verifying a release | hsh"
 description: "How to report a vulnerability in hsh, what it defends against, what is a stub or not yet done, the checks that run, and how to verify a release."
 keywords: "hsh security, password hashing security, bcrypt truncation, constant time verify, cosign verify hsh"
 author: "Sebastien Rousseau"

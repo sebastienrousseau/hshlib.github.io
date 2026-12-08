@@ -2,7 +2,7 @@
 name: "hsh"
 short_name: "hsh"
 title: "hsh: password hashing for Rust, with rehash on login"
-description: "hsh is a password hashing library for Rust: Argon2id, bcrypt, scrypt and PBKDF2 behind one policy, PHC strings, rehash on login when the policy changes, a versioned pepper, a FIPS 140-3 mode and a command-line tool."
+description: "hsh is a password hashing library for Rust: Argon2id, bcrypt, scrypt and PBKDF2 behind one policy, with rehash on login and a FIPS 140-3 mode."
 keywords: "hsh, Rust password hashing, Argon2id, bcrypt, scrypt, PBKDF2, PHC string, password pepper, FIPS 140-3, rehash"
 author: "Sebastien Rousseau"
 date: "2026-10-26"

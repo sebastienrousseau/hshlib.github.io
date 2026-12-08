@@ -2,7 +2,7 @@
 name: "hsh"
 short_name: "hsh"
 title: "Frequently asked questions about hsh | hsh"
-description: "Answers about hsh: what it is, quantum resistance, choosing an algorithm, migrating hashes, FIPS 140-3, cloud peppers, long bcrypt passwords, no_std, versions and the licence."
+description: "Answers about hsh: quantum resistance, choosing an algorithm, migrating hashes, FIPS 140-3, peppers, long bcrypt passwords, no_std and the licence."
 keywords: "hsh faq, hsh FIPS, hsh quantum, hsh bcrypt 72 bytes, hsh pepper KMS"
 author: "Sebastien Rousseau"
 date: "2026-10-26"

@@ -1,8 +1,8 @@
 ---
 name: "hsh"
 short_name: "hsh"
-title: "Features: one policy, rehash on login, pepper and FIPS 140-3 mode | hsh"
-description: "What hsh does: hashing and verifying under one policy, rehash on login, Argon2id, bcrypt, scrypt and PBKDF2, a versioned HMAC pepper, a fail-closed FIPS 140-3 mode, safety rails, a command-line tool and general-purpose digests."
+title: "Features: one policy, rehash on login, FIPS 140-3 | hsh"
+description: "hsh hashes and verifies under one policy, rehashes on login, and offers Argon2id, bcrypt, scrypt, PBKDF2, a versioned pepper and a FIPS 140-3 mode."
 keywords: "hsh features, password policy Rust, rehash on login, password pepper Rust, FIPS PBKDF2 Rust, bcrypt 72 bytes"
 author: "Sebastien Rousseau"
 date: "2026-10-26"

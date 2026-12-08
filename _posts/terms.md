@@ -2,7 +2,7 @@
 name: "hsh"
 short_name: "hsh"
 title: "Terms of use | hsh"
-description: "The terms for using hshlib.com and the licences that apply to hsh and to this website's source."
+description: "The terms for using hshlib.com, and the licences that apply to the hsh library and to the source code of this website: Apache-2.0 or MIT."
 keywords: "hsh terms, hsh licence"
 author: "Sebastien Rousseau"
 date: "2026-10-26"
