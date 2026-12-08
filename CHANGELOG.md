@@ -7,7 +7,33 @@ are documented here.
 
 ## [0.0.5] - Unreleased
 
+### Added
+
+- Cloudflare Workers static assets host the site (WEBSITE-STANDARD
+  section 1): `wrangler.jsonc` deploys `hshlib-preview` on workers.dev
+  from `feat/**` pushes and `hshlib` on the `hshlib.com/*` route from
+  `main`, through `.github/workflows/deploy-cloudflare.yml` (a dry run
+  on pull requests). A missing page gets the site's 404 page with a 404
+  status, and `worker/notFound.js` answers `/404` with a 404 too.
+- `mise.toml` pins ssg 0.0.77, the version CI installs by SHA-256
+  (was 0.0.69).
+- The layouts are declared as `themes/hshlib` in ssg-themes; the
+  quality gate fails when `_layouts/` differs from the theme at its
+  pinned commit (`make theme-sync`).
+- Dependabot keeps the SHA-pinned GitHub Actions current.
+
 ### Changed
+
+- The build writes `public/` instead of `docs/`. `scripts/prune-output.py`
+  drops what the host must not serve: nested sitemap and feed copies,
+  the news sitemap, CNAME, ssg's build caches and `/404/` (the root
+  `404.html` is noindex). `scripts/check-seo.py` fails the build on
+  `index.html` links, development hosts and sitemap defects.
+- The logo and favicon come from cloudcdn.pro, which the page CSP now
+  allows for images. `/.well-known/ai-plugin.json` and `mcp.json` are
+  off: the site has no such endpoints.
+- `security.txt` is published at the root as well (ssg wrote an empty
+  file there), and expires within a year.
 
 - The API guide moves from /documentation/ to /guide/. hshlib.com
   redirects /documentation to the API reference on docs.hshlib.com, so
