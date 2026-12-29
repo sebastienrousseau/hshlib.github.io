@@ -188,8 +188,8 @@ make clean       # remove build output
 
 `.github/workflows/quality-gate.yml` runs `make build` on every pull request.
 `.github/workflows/deploy-cloudflare.yml` dry-runs the Worker config on
-pull requests, deploys `public/` to the `hshlib-preview` Worker on
-workers.dev from `feat/**` pushes, and to the `hshlib` Worker on the
+pull requests, deploys `public/` to the `hshlib-site-preview` Worker on
+workers.dev from `feat/**` pushes, and to the `hshlib-site` Worker on the
 `hshlib.com/*` route from `main`. `worker/notFound.js` answers `/404`
 with a 404 status. The logo and favicon come from cloudcdn.pro.
 `docs/WEBSITE-RUNBOOK.md` records the hosting, zone and SEO checks.
