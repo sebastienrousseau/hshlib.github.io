@@ -43,6 +43,9 @@ In step with hsh 0.0.14.
 
 ### Changed
 
+- The Cloudflare Workers say what they are: `hshlib` is now `hshlib-site` and
+  `hshlib-preview` is now `hshlib-site-preview`. The route and the site are
+  unchanged.
 - The layouts come from the renamed, brand-free `digest` theme
   (formerly `hshlib`) in ssg-themes.github.io. The product copy the
   old layouts printed now lives in each page's front matter, so the

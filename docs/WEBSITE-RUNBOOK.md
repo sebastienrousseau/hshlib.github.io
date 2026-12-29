@@ -17,6 +17,9 @@ site's `security.txt`; the zone's managed security.txt (which answers
 <https://docs.hshlib.com/hsh/index.html>, a zone rule.
 
 ## 1. Hosting and deploy
+- [x] Workers named by product and type
+  (2026-12-29: `hshlib` is now `hshlib-site` and `hshlib-preview` is now
+  `hshlib-site-preview`; earlier entries use the old names.)
 - [x] wrangler config: preview and env.production, route hshlib.com/*
   (`wrangler.jsonc`: `hshlib-preview` on workers.dev, `env.production`
   `hshlib` with route `hshlib.com/*`, zone_name `hshlib.com`;
